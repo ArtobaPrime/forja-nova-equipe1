@@ -1,0 +1,1 @@
+Evidências da máquina virtual
